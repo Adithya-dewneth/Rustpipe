@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <PreferenceCategory android:title="Engine and rendering">
+        <ListPreference
+            android:key="engine"
+            android:title="Rendering engine"
+            android:summary="%s (more engines can be added later)"
+            android:entries="@array/engine_entries"
+            android:entryValues="@array/engine_values"
+            android:defaultValue="system" />
+        <ListPreference
+            android:key="render_mode"
+            android:title="Hardware acceleration"
+            android:summary="%s"
+            android:entries="@array/render_entries"
+            android:entryValues="@array/render_values"
+            android:defaultValue="auto" />
+        <ListPreference
+            android:key="ua_mode"
+            android:title="Site version / user agent"
+            android:summary="%s"
+            android:entries="@array/ua_entries"
+            android:entryValues="@array/ua_values"
+            android:defaultValue="mobile" />
+        <EditTextPreference
+            android:key="custom_ua"
+            android:title="Custom user agent"
+            android:summary="Used when the option above is set to Custom"
+            android:dialogTitle="Custom user agent" />
+        <ListPreference
+            android:key="text_zoom"
+            android:title="Text size"
+            android:summary="%s"
+            android:entries="@array/zoom_entries"
+            android:entryValues="@array/zoom_values"
+            android:defaultValue="100" />
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="Display">
+        <SwitchPreference
+            android:key="show_bottom_bar"
+            android:title="Bottom navigation bar"
+            android:summary="Home, Search, Subscriptions, Library and More"
+            android:defaultValue="true" />
+        <ListPreference
+            android:key="ui_mode"
+            android:title="Interface style"
+            android:summary="%s (modern adds animations)"
+            android:entries="@array/ui_entries"
+            android:entryValues="@array/ui_values"
+            android:defaultValue="auto" />
+        <ListPreference
+            android:key="start_page"
+            android:title="Start page"
+            android:summary="%s"
+            android:entries="@array/start_entries"
+            android:entryValues="@array/start_values"
+            android:defaultValue="home" />
+        <ListPreference
+            android:key="orientation"
+            android:title="Screen orientation"
+            android:summary="%s"
+            android:entries="@array/orient_entries"
+            android:entryValues="@array/orient_values"
+            android:defaultValue="auto" />
+        <SwitchPreference
+            android:key="fullscreen_app"
+            android:title="Hide status bar"
+            android:summary="Use the whole screen"
+            android:defaultValue="false" />
+        <SwitchPreference
+            android:key="keep_screen_on"
+            android:title="Keep screen on"
+            android:summary="Stop the screen from turning off while the app is open"
+            android:defaultValue="false" />
+        <SwitchPreference
+            android:key="dark_theme"
+            android:title="Dark theme"
+            android:summary="Asks YouTube for its dark theme (best effort)"
+            android:defaultValue="false" />
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="Layout cleanup">
+        <SwitchPreference
+            android:key="hide_yt_nav"
+            android:title="Hide YouTube's own bottom bar"
+            android:summary="Only when the app bottom bar is on"
+            android:defaultValue="true" />
+        <SwitchPreference
+            android:key="hide_topbar"
+            android:title="Hide YouTube's top bar"
+            android:summary="Use the app Search button instead"
+            android:defaultValue="false" />
+        <SwitchPreference
+            android:key="hide_shorts"
+            android:title="Hide Shorts"
+            android:defaultValue="false" />
+        <SwitchPreference
+            android:key="hide_comments"
+            android:title="Hide comments"
+            android:defaultValue="false" />
+        <SwitchPreference
+            android:key="hide_related"
+            android:title="Hide related videos"
+            android:summary="On the video page"
+            android:defaultValue="false" />
+        <EditTextPreference
+            android:key="custom_css"
+            android:title="Custom CSS"
+            android:summary="Your own CSS rules, injected into every page"
+            android:dialogTitle="Custom CSS" />
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="Playback">
+        <SwitchPreference
+            android:key="background_play"
+            android:title="Background play"
+            android:summary="Keep playing when you leave the app (shows a notification, best effort)"
+            android:defaultValue="false" />
+        <ListPreference
+            android:key="playback_speed"
+            android:title="Default playback speed"
+            android:summary="%s"
+            android:entries="@array/speed_entries"
+            android:entryValues="@array/speed_values"
+            android:defaultValue="1" />
+        <ListPreference
+            android:key="max_quality"
+            android:title="Preferred video quality"
+            android:summary="%s (best effort, YouTube may ignore it)"
+            android:entries="@array/quality_entries"
+            android:entryValues="@array/quality_values"
+            android:defaultValue="auto" />
+        <ListPreference
+            android:key="codec_mode"
+            android:title="Video codec"
+            android:summary="%s (H.264 only suits old phones, best effort)"
+            android:entries="@array/codec_entries"
+            android:entryValues="@array/codec_values"
+            android:defaultValue="auto" />
+        <SwitchPreference
+            android:key="limit_30fps"
+            android:title="Limit to 30 fps"
+            android:summary="Skips 60 fps streams (best effort)"
+            android:defaultValue="false" />
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="Memory and performance">
+        <SwitchPreference
+            android:key="low_ram_mode"
+            android:title="Low RAM mode"
+            android:summary="No animations, free page after 2 minutes in background, clear cache when memory is low"
+            android:defaultValue="false" />
+        <SwitchPreference
+            android:key="block_images"
+            android:title="Data saver: block images"
+            android:summary="Thumbnails will not load"
+            android:defaultValue="false" />
+        <SwitchPreference
+            android:key="reduce_animations"
+            android:title="Reduce animations"
+            android:defaultValue="false" />
+        <SwitchPreference
+            android:key="clear_cache_on_trim"
+            android:title="Clear cache when memory is low"
+            android:defaultValue="true" />
+        <ListPreference
+            android:key="discard_minutes"
+            android:title="Free page in background"
+            android:summary="%s (not used while background play is on)"
+            android:entries="@array/discard_entries"
+            android:entryValues="@array/discard_values"
+            android:defaultValue="0" />
+        <SwitchPreference
+            android:key="show_mem_meter"
+            android:title="Memory meter"
+            android:summary="Show memory use on screen"
+            android:defaultValue="false" />
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="Privacy and data">
+        <Preference
+            android:key="clear_cache"
+            android:title="Clear cache" />
+        <Preference
+            android:key="clear_cookies"
+            android:title="Clear cookies"
+            android:summary="You will be signed out" />
+        <Preference
+            android:key="clear_all"
+            android:title="Clear all browsing data"
+            android:summary="Cache, cookies, history and site storage" />
+        <SwitchPreference
+            android:key="cookie_vault"
+            android:title="Keep sign-in backup (experimental)"
+            android:summary="Stores a private copy of your sign-in cookies inside the app so you stay signed in if the engine's cookies are lost or you switch engines"
+            android:defaultValue="false" />
+        <SwitchPreference
+            android:key="clear_on_exit"
+            android:title="Clear data on exit"
+            android:defaultValue="false" />
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="About">
+        <Preference
+            android:key="about"
+            android:title="This device and engine"
+            android:selectable="false" />
+        <Preference
+            android:key="certs"
+            android:title="Certificates"
+            android:selectable="false" />
+        <Preference
+            android:key="engines"
+            android:title="Engines and updates"
+            android:summary="Engine info, and install any release (upgrade or downgrade)" />
+        <Preference
+            android:key="licenses"
+            android:title="Changelog and licenses" />
+        <Preference
+            android:key="export_settings"
+            android:title="Export settings"
+            android:summary="Share your settings as text so you can restore them later" />
+        <Preference
+            android:key="import_settings"
+            android:title="Import settings"
+            android:summary="Paste a settings backup" />
+        <Preference
+            android:key="reset"
+            android:title="Reset all settings" />
+    </PreferenceCategory>
+</PreferenceScreen>

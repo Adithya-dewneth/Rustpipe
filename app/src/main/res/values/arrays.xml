@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="engine_entries"><item>System WebView</item></string-array>
+    <string-array name="engine_values"><item>system</item></string-array>
+
+    <string-array name="render_entries">
+        <item>Auto (recommended)</item>
+        <item>Force hardware acceleration</item>
+        <item>Force software (may break video)</item>
+    </string-array>
+    <string-array name="render_values"><item>auto</item><item>hardware</item><item>software</item></string-array>
+
+    <string-array name="ua_entries">
+        <item>Mobile Chrome (default)</item>
+        <item>Device default</item>
+        <item>Desktop site</item>
+        <item>Custom user agent</item>
+    </string-array>
+    <string-array name="ua_values"><item>mobile</item><item>device</item><item>desktop</item><item>custom</item></string-array>
+
+    <string-array name="zoom_entries"><item>80%</item><item>90%</item><item>100%</item><item>110%</item><item>125%</item><item>150%</item></string-array>
+    <string-array name="zoom_values"><item>80</item><item>90</item><item>100</item><item>110</item><item>125</item><item>150</item></string-array>
+
+    <string-array name="start_entries"><item>Home</item><item>Subscriptions</item><item>YouTube Music</item><item>Last visited page</item></string-array>
+    <string-array name="start_values"><item>home</item><item>subs</item><item>music</item><item>last</item></string-array>
+
+    <string-array name="orient_entries"><item>Auto</item><item>Portrait</item><item>Landscape</item></string-array>
+    <string-array name="orient_values"><item>auto</item><item>portrait</item><item>landscape</item></string-array>
+
+    <string-array name="speed_entries"><item>0.5x</item><item>0.75x</item><item>1x (normal)</item><item>1.25x</item><item>1.5x</item><item>1.75x</item><item>2x</item></string-array>
+    <string-array name="speed_values"><item>0.5</item><item>0.75</item><item>1</item><item>1.25</item><item>1.5</item><item>1.75</item><item>2</item></string-array>
+
+    <string-array name="quality_entries"><item>Auto</item><item>144p</item><item>240p</item><item>360p</item><item>480p</item><item>720p</item><item>1080p</item></string-array>
+    <string-array name="quality_values"><item>auto</item><item>144</item><item>240</item><item>360</item><item>480</item><item>720</item><item>1080</item></string-array>
+
+    <string-array name="discard_entries"><item>Never</item><item>After 2 minutes</item><item>After 5 minutes</item><item>After 10 minutes</item><item>After 30 minutes</item></string-array>
+    <string-array name="discard_values"><item>0</item><item>2</item><item>5</item><item>10</item><item>30</item></string-array>
+
+    <string-array name="codec_entries"><item>Auto</item><item>H.264 only</item></string-array>
+    <string-array name="codec_values"><item>auto</item><item>h264</item></string-array>
+
+    <string-array name="ui_entries"><item>Auto (modern on Android 5+)</item><item>Classic</item><item>Modern</item></string-array>
+    <string-array name="ui_values"><item>auto</item><item>classic</item><item>modern</item></string-array>
+</resources>

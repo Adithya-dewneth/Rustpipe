@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RustPipe</string>
+    <!-- Edit this line: shown on the Changelog and licenses page -->
+    <string name="app_copyright">Copyright (c) 2026 RustPipe authors</string>
+</resources>
